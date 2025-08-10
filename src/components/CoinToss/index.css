@@ -1,0 +1,74 @@
+.container {
+  background-color: #e2a139;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.coin-con {
+  background-color: #ffffff;
+  background-size: cover;
+  border-radius: 8px;
+  padding: 30px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  font-family: 'roboto';
+  font-size: 50px;
+  font-weight: 500;
+  color: #a35200;
+  margin-bottom: 5px;
+}
+
+.caption {
+  font-family: 'roboto';
+  font-size: 30px;
+  font-weight: 500;
+  color: #334155;
+  margin-bottom: 5px;
+}
+
+.coin-image {
+  height: 200px;
+  margin-bottom: 5px;
+}
+
+.btn {
+  font-family: 'roboto';
+  font-size: 20px;
+  font-weight: 500;
+  color: #a35200;
+  background-color: #e2a139;
+  border-radius: 8px;
+  padding: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border: 0px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  outline: none;
+}
+
+.result-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.result {
+  font-family: 'roboto';
+  font-size: 20px;
+  font-weight: 500;
+  color: #475569;
+  margin-right: 10px;
+  margin-left: 10px;
+}
